@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Interactive academic planner — add, complete and delete study tasks."
+    />
+    <title>Academic Planner — Wilfried Akpe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <nav class="nav-inner" aria-label="Primary">
+        <a class="brand" href="index.html">Wilfried Akpe</a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="planner.html">Planner</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button
+          class="theme-toggle"
+          aria-label="Toggle dark mode"
+          title="Toggle theme"
+        >
+          🌙
+        </button>
+        <button
+          class="nav-toggle"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section>
+        <h1 class="section-title reveal">Academic Planner</h1>
+        <p class="section-subtitle reveal">
+          Add your study tasks, mark them complete and delete the ones you're
+          done with. Everything is saved in your browser automatically.
+        </p>
+
+        <div class="planner-wrap">
+          <form
+            id="task-form"
+            class="card planner-form"
+            aria-label="Add a task"
+          >
+            <input
+              type="text"
+              id="task-title"
+              placeholder="Finish physics lab report"
+              aria-label="Task name"
+              required
+            />
+            <input type="date" id="task-date" aria-label="Due date" />
+            <select id="task-priority" aria-label="Priority">
+              <option value="high">High priority</option>
+              <option value="medium" selected>Medium priority</option>
+              <option value="low">Low priority</option>
+            </select>
+            <button type="submit" class="btn btn-primary">＋ Add Task</button>
+          </form>
+
+          <div
+            class="progress-summary"
+            id="progress-summary"
+            aria-live="polite"
+          ></div>
+
+          <div class="planner-toolbar">
+            <div
+              class="filters"
+              id="filters"
+              role="group"
+              aria-label="Filter tasks"
+            >
+              <button data-filter="all" class="active">All</button>
+              <button data-filter="active">Active</button>
+              <button data-filter="completed">Completed</button>
+            </div>
+            <button
+              id="clear-completed"
+              class="btn btn-ghost"
+              style="padding: 0.45rem 0.9rem"
+            >
+              Clear completed
+            </button>
+          </div>
+
+          <ul class="task-list" id="task-list" aria-live="polite"></ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div>
+          <h4>Wilfried Akpe</h4>
+          <p style="color: var(--text-muted); max-width: 260px">
+            Student portfolio &amp; academic management website.
+          </p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="planner.html">Planner</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Connect</h4>
+          <ul>
+            <li>
+              <a
+                href="https://wilfriedy.github.io/"
+                target="_blank"
+                rel="noopener"
+                >Website</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://github.com/wilfriedy"
+                target="_blank"
+                rel="noopener"
+                >GitHub</a
+              >
+            </li>
+            <li><a href="mailto:w.akpe4784@miva.edu.ng">Email</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">
+        © <span id="year">2026</span> Wilfried Akpe. Built with HTML, CSS &amp;
+        JavaScript.
+      </p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/planner.js"></script>
+  </body>
+</html>

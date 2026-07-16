@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Wilfried Akpe — university student portfolio and academic management website."
+    />
+    <title>Wilfried Akpe — Student Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <nav class="nav-inner" aria-label="Primary">
+        <a class="brand" href="index.html"> Wilfried Akpe </a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="planner.html">Planner</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button
+          class="theme-toggle"
+          aria-label="Toggle dark mode"
+          title="Toggle theme"
+        >
+          🌙
+        </button>
+        <button
+          class="nav-toggle"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="container hero">
+        <div class="hero-text">
+          <span class="eyebrow">Computer Science Student</span>
+          <h1>Hi, I'm Wilfried Akpe 👋</h1>
+          <p class="lead">
+            A university student passionate about web development, software
+            engineering and building things that make student life easier.
+            Welcome to my portfolio — explore my skills, projects and academic
+            journey.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="projects.html"
+              >View my projects →</a
+            >
+            <a class="btn btn-ghost" href="contact.html">Get in touch</a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <div
+            class="placeholder"
+            role="img"
+            aria-label="Portrait placeholder"
+          ></div>
+        </div>
+      </section>
+
+      <section class="container">
+        <div class="card info-block reveal">
+          <h2>A little about me</h2>
+          <p style="color: var(--text-muted); margin-top: 0.6rem">
+            I'm a first-year Computer Science student at the University of
+            Technology. I enjoy turning ideas into clean, accessible websites
+            and applications. When I'm not coding, you'll find me contributing
+            to open-source projects, mentoring first-year students, or exploring
+            new technologies. This site is both my personal portfolio and a
+            small academic-management tool I built to organise my own
+            coursework.
+          </p>
+          <div class="hero-actions" style="margin-top: 1.5rem">
+            <a class="btn btn-primary" href="about.html">More about me</a>
+            <a class="btn btn-ghost" href="planner.html"
+              >Try my Academic Planner</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="container">
+        <h2 class="section-title reveal">What I do</h2>
+        <p class="section-subtitle reveal">
+          A quick snapshot of the areas I work in.
+        </p>
+        <div class="about-grid">
+          <div class="card info-block reveal">
+            <h3>💻 Web Development</h3>
+            <p style="color: var(--text-muted)">
+              Responsive, accessible front-ends built with HTML, CSS and
+              JavaScript.
+            </p>
+          </div>
+          <div class="card info-block reveal">
+            <h3>📊 Problem Solving</h3>
+            <p style="color: var(--text-muted)">
+              Data structures, algorithms and clean, maintainable code.
+            </p>
+          </div>
+          <div class="card info-block reveal">
+            <h3>🎨 UI Design</h3>
+            <p style="color: var(--text-muted)">
+              Designing intuitive, mobile-friendly interfaces with a consistent
+              look and feel.
+            </p>
+          </div>
+          <div class="card info-block reveal">
+            <h3>🤝 Collaboration</h3>
+            <p style="color: var(--text-muted)">
+              Version control with Git and working effectively in student
+              project teams.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div>
+          <h4>Wilfried Akpe</h4>
+          <p style="color: var(--text-muted); max-width: 260px">
+            Student portfolio &amp; academic management website.
+          </p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="planner.html">Planner</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Connect</h4>
+          <ul>
+            <li>
+              <a
+                href="https://wilfriedy.github.io/"
+                target="_blank"
+                rel="noopener"
+                >Website</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://github.com/wilfriedy"
+                target="_blank"
+                rel="noopener"
+                >GitHub</a
+              >
+            </li>
+            <li><a href="mailto:w.akpe4784@miva.edu.ng">Email</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">
+        © <span id="year">2026</span> Wilfried Akpe. Built with HTML, CSS &amp;
+        JavaScript.
+      </p>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
